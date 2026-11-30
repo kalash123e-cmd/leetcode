@@ -9,6 +9,7 @@
 | [0012-integer-to-roman](https://github.com/kalash123e-cmd/leetcode/tree/master/0012-integer-to-roman) |
 | [0029-divide-two-integers](https://github.com/kalash123e-cmd/leetcode/tree/master/0029-divide-two-integers) |
 | [0048-rotate-image](https://github.com/kalash123e-cmd/leetcode/tree/master/0048-rotate-image) |
+| [0223-rectangle-area](https://github.com/kalash123e-cmd/leetcode/tree/master/0223-rectangle-area) |
 | [0258-add-digits](https://github.com/kalash123e-cmd/leetcode/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/kalash123e-cmd/leetcode/tree/master/0268-missing-number) |
 | [0292-nim-game](https://github.com/kalash123e-cmd/leetcode/tree/master/0292-nim-game) |
@@ -782,6 +783,7 @@
 ## Geometry
 |  |
 | ------- |
+| [0223-rectangle-area](https://github.com/kalash123e-cmd/leetcode/tree/master/0223-rectangle-area) |
 | [0973-k-closest-points-to-origin](https://github.com/kalash123e-cmd/leetcode/tree/master/0973-k-closest-points-to-origin) |
 ## Database
 |  |
