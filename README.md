@@ -19,6 +19,7 @@
 | [0509-fibonacci-number](https://github.com/kalash123e-cmd/leetcode/tree/master/0509-fibonacci-number) |
 | [0633-sum-of-square-numbers](https://github.com/kalash123e-cmd/leetcode/tree/master/0633-sum-of-square-numbers) |
 | [0836-rectangle-overlap](https://github.com/kalash123e-cmd/leetcode/tree/master/0836-rectangle-overlap) |
+| [0878-nth-magical-number](https://github.com/kalash123e-cmd/leetcode/tree/master/0878-nth-magical-number) |
 | [0973-k-closest-points-to-origin](https://github.com/kalash123e-cmd/leetcode/tree/master/0973-k-closest-points-to-origin) |
 | [1201-ugly-number-iii](https://github.com/kalash123e-cmd/leetcode/tree/master/1201-ugly-number-iii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/kalash123e-cmd/leetcode/tree/master/1248-count-number-of-nice-subarrays) |
@@ -242,6 +243,7 @@
 | [0713-subarray-product-less-than-k](https://github.com/kalash123e-cmd/leetcode/tree/master/0713-subarray-product-less-than-k) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/kalash123e-cmd/leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/kalash123e-cmd/leetcode/tree/master/0875-koko-eating-bananas) |
+| [0878-nth-magical-number](https://github.com/kalash123e-cmd/leetcode/tree/master/0878-nth-magical-number) |
 | [1095-find-in-mountain-array](https://github.com/kalash123e-cmd/leetcode/tree/master/1095-find-in-mountain-array) |
 | [1201-ugly-number-iii](https://github.com/kalash123e-cmd/leetcode/tree/master/1201-ugly-number-iii) |
 | [1208-get-equal-substrings-within-budget](https://github.com/kalash123e-cmd/leetcode/tree/master/1208-get-equal-substrings-within-budget) |
@@ -1111,9 +1113,11 @@
 ## Least Common Multiple
 |  |
 | ------- |
+| [0878-nth-magical-number](https://github.com/kalash123e-cmd/leetcode/tree/master/0878-nth-magical-number) |
 | [1201-ugly-number-iii](https://github.com/kalash123e-cmd/leetcode/tree/master/1201-ugly-number-iii) |
 ## Inclusion-Exclusion Principle
 |  |
 | ------- |
+| [0878-nth-magical-number](https://github.com/kalash123e-cmd/leetcode/tree/master/0878-nth-magical-number) |
 | [1201-ugly-number-iii](https://github.com/kalash123e-cmd/leetcode/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
