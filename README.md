@@ -412,6 +412,7 @@
 | [3340-check-balanced-string](https://github.com/kalash123e-cmd/leetcode/tree/master/3340-check-balanced-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/kalash123e-cmd/leetcode/tree/master/3498-reverse-degree-of-a-string) |
 | [3612-process-string-with-special-operations-i](https://github.com/kalash123e-cmd/leetcode/tree/master/3612-process-string-with-special-operations-i) |
+| [3889-mirror-frequency-distance](https://github.com/kalash123e-cmd/leetcode/tree/master/3889-mirror-frequency-distance) |
 | [3941-password-strength](https://github.com/kalash123e-cmd/leetcode/tree/master/3941-password-strength) |
 ## Stack
 |  |
@@ -539,6 +540,7 @@
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/kalash123e-cmd/leetcode/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/kalash123e-cmd/leetcode/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/kalash123e-cmd/leetcode/tree/master/3731-find-missing-elements) |
+| [3889-mirror-frequency-distance](https://github.com/kalash123e-cmd/leetcode/tree/master/3889-mirror-frequency-distance) |
 | [3890-integers-with-multiple-sum-of-two-cubes](https://github.com/kalash123e-cmd/leetcode/tree/master/3890-integers-with-multiple-sum-of-two-cubes) |
 | [3941-password-strength](https://github.com/kalash123e-cmd/leetcode/tree/master/3941-password-strength) |
 | [3969-valid-subarrays-with-matching-sum-digits-i](https://github.com/kalash123e-cmd/leetcode/tree/master/3969-valid-subarrays-with-matching-sum-digits-i) |
@@ -566,6 +568,7 @@
 | [2287-rearrange-characters-to-make-target-string](https://github.com/kalash123e-cmd/leetcode/tree/master/2287-rearrange-characters-to-make-target-string) |
 | [2364-count-number-of-bad-pairs](https://github.com/kalash123e-cmd/leetcode/tree/master/2364-count-number-of-bad-pairs) |
 | [3084-count-substrings-starting-and-ending-with-given-character](https://github.com/kalash123e-cmd/leetcode/tree/master/3084-count-substrings-starting-and-ending-with-given-character) |
+| [3889-mirror-frequency-distance](https://github.com/kalash123e-cmd/leetcode/tree/master/3889-mirror-frequency-distance) |
 | [3890-integers-with-multiple-sum-of-two-cubes](https://github.com/kalash123e-cmd/leetcode/tree/master/3890-integers-with-multiple-sum-of-two-cubes) |
 ## Greedy
 |  |
