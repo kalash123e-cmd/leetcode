@@ -2,15 +2,13 @@ class Solution {
 public:
     vector<int> findGoodIntegers(int n) {
         unordered_map<int,int> f;
-        for(int i = 1; i<=1000; i++){
+        for(int i = 1; i<=cbrt(n); i++){
             int j = i;
             long long sum = (i*i*i) + (j*j*j);
             j++;
             while(sum<=n){
                 f[sum]++;
-                // j++;
-                sum = (i*i*i) + (j*j*j);
-                
+                sum = (i*i*i) + (j*j*j);                
                 j++;
             }
         }
