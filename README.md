@@ -97,6 +97,7 @@
 | [0238-product-of-array-except-self](https://github.com/kalash123e-cmd/leetcode/tree/master/0238-product-of-array-except-self) |
 | [0239-sliding-window-maximum](https://github.com/kalash123e-cmd/leetcode/tree/master/0239-sliding-window-maximum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/kalash123e-cmd/leetcode/tree/master/0240-search-a-2d-matrix-ii) |
+| [0260-single-number-iii](https://github.com/kalash123e-cmd/leetcode/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/kalash123e-cmd/leetcode/tree/master/0268-missing-number) |
 | [0275-h-index-ii](https://github.com/kalash123e-cmd/leetcode/tree/master/0275-h-index-ii) |
 | [0283-move-zeroes](https://github.com/kalash123e-cmd/leetcode/tree/master/0283-move-zeroes) |
@@ -644,6 +645,7 @@
 | [0029-divide-two-integers](https://github.com/kalash123e-cmd/leetcode/tree/master/0029-divide-two-integers) |
 | [0078-subsets](https://github.com/kalash123e-cmd/leetcode/tree/master/0078-subsets) |
 | [0137-single-number-ii](https://github.com/kalash123e-cmd/leetcode/tree/master/0137-single-number-ii) |
+| [0260-single-number-iii](https://github.com/kalash123e-cmd/leetcode/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/kalash123e-cmd/leetcode/tree/master/0268-missing-number) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/kalash123e-cmd/leetcode/tree/master/1684-count-the-number-of-consistent-strings) |
 ## Matrix
