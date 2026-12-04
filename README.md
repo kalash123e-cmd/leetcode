@@ -349,6 +349,7 @@
 | [2149-rearrange-array-elements-by-sign](https://github.com/kalash123e-cmd/leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/kalash123e-cmd/leetcode/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2491-divide-players-into-teams-of-equal-skill](https://github.com/kalash123e-cmd/leetcode/tree/master/2491-divide-players-into-teams-of-equal-skill) |
+| [3884-first-matching-character-from-both-ends](https://github.com/kalash123e-cmd/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sweep Line
 |  |
 | ------- |
@@ -417,6 +418,7 @@
 | [3340-check-balanced-string](https://github.com/kalash123e-cmd/leetcode/tree/master/3340-check-balanced-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/kalash123e-cmd/leetcode/tree/master/3498-reverse-degree-of-a-string) |
 | [3612-process-string-with-special-operations-i](https://github.com/kalash123e-cmd/leetcode/tree/master/3612-process-string-with-special-operations-i) |
+| [3884-first-matching-character-from-both-ends](https://github.com/kalash123e-cmd/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 | [3889-mirror-frequency-distance](https://github.com/kalash123e-cmd/leetcode/tree/master/3889-mirror-frequency-distance) |
 | [3941-password-strength](https://github.com/kalash123e-cmd/leetcode/tree/master/3941-password-strength) |
 ## Stack
