@@ -192,6 +192,7 @@
 | [2260-minimum-consecutive-cards-to-pick-up](https://github.com/kalash123e-cmd/leetcode/tree/master/2260-minimum-consecutive-cards-to-pick-up) |
 | [2270-number-of-ways-to-split-array](https://github.com/kalash123e-cmd/leetcode/tree/master/2270-number-of-ways-to-split-array) |
 | [2274-maximum-consecutive-floors-without-special-floors](https://github.com/kalash123e-cmd/leetcode/tree/master/2274-maximum-consecutive-floors-without-special-floors) |
+| [2301-match-substring-after-replacement](https://github.com/kalash123e-cmd/leetcode/tree/master/2301-match-substring-after-replacement) |
 | [2348-number-of-zero-filled-subarrays](https://github.com/kalash123e-cmd/leetcode/tree/master/2348-number-of-zero-filled-subarrays) |
 | [2364-count-number-of-bad-pairs](https://github.com/kalash123e-cmd/leetcode/tree/master/2364-count-number-of-bad-pairs) |
 | [2381-shifting-letters-ii](https://github.com/kalash123e-cmd/leetcode/tree/master/2381-shifting-letters-ii) |
@@ -410,6 +411,7 @@
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/kalash123e-cmd/leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/kalash123e-cmd/leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2287-rearrange-characters-to-make-target-string](https://github.com/kalash123e-cmd/leetcode/tree/master/2287-rearrange-characters-to-make-target-string) |
+| [2301-match-substring-after-replacement](https://github.com/kalash123e-cmd/leetcode/tree/master/2301-match-substring-after-replacement) |
 | [2381-shifting-letters-ii](https://github.com/kalash123e-cmd/leetcode/tree/master/2381-shifting-letters-ii) |
 | [2390-removing-stars-from-a-string](https://github.com/kalash123e-cmd/leetcode/tree/master/2390-removing-stars-from-a-string) |
 | [2414-length-of-the-longest-alphabetical-continuous-substring](https://github.com/kalash123e-cmd/leetcode/tree/master/2414-length-of-the-longest-alphabetical-continuous-substring) |
@@ -546,6 +548,7 @@
 | [2225-find-players-with-zero-or-one-losses](https://github.com/kalash123e-cmd/leetcode/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [2260-minimum-consecutive-cards-to-pick-up](https://github.com/kalash123e-cmd/leetcode/tree/master/2260-minimum-consecutive-cards-to-pick-up) |
 | [2287-rearrange-characters-to-make-target-string](https://github.com/kalash123e-cmd/leetcode/tree/master/2287-rearrange-characters-to-make-target-string) |
+| [2301-match-substring-after-replacement](https://github.com/kalash123e-cmd/leetcode/tree/master/2301-match-substring-after-replacement) |
 | [2364-count-number-of-bad-pairs](https://github.com/kalash123e-cmd/leetcode/tree/master/2364-count-number-of-bad-pairs) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/kalash123e-cmd/leetcode/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2491-divide-players-into-teams-of-equal-skill](https://github.com/kalash123e-cmd/leetcode/tree/master/2491-divide-players-into-teams-of-equal-skill) |
@@ -1048,6 +1051,7 @@
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/kalash123e-cmd/leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [2301-match-substring-after-replacement](https://github.com/kalash123e-cmd/leetcode/tree/master/2301-match-substring-after-replacement) |
 ## Z Algorithm
 |  |
 | ------- |
