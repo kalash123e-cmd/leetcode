@@ -21,6 +21,7 @@
 | [0628-maximum-product-of-three-numbers](https://github.com/kalash123e-cmd/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0633-sum-of-square-numbers](https://github.com/kalash123e-cmd/leetcode/tree/master/0633-sum-of-square-numbers) |
 | [0836-rectangle-overlap](https://github.com/kalash123e-cmd/leetcode/tree/master/0836-rectangle-overlap) |
+| [0869-reordered-power-of-2](https://github.com/kalash123e-cmd/leetcode/tree/master/0869-reordered-power-of-2) |
 | [0878-nth-magical-number](https://github.com/kalash123e-cmd/leetcode/tree/master/0878-nth-magical-number) |
 | [0973-k-closest-points-to-origin](https://github.com/kalash123e-cmd/leetcode/tree/master/0973-k-closest-points-to-origin) |
 | [1201-ugly-number-iii](https://github.com/kalash123e-cmd/leetcode/tree/master/1201-ugly-number-iii) |
@@ -536,6 +537,7 @@
 | [0692-top-k-frequent-words](https://github.com/kalash123e-cmd/leetcode/tree/master/0692-top-k-frequent-words) |
 | [0767-reorganize-string](https://github.com/kalash123e-cmd/leetcode/tree/master/0767-reorganize-string) |
 | [0791-custom-sort-string](https://github.com/kalash123e-cmd/leetcode/tree/master/0791-custom-sort-string) |
+| [0869-reordered-power-of-2](https://github.com/kalash123e-cmd/leetcode/tree/master/0869-reordered-power-of-2) |
 | [0890-find-and-replace-pattern](https://github.com/kalash123e-cmd/leetcode/tree/master/0890-find-and-replace-pattern) |
 | [0904-fruit-into-baskets](https://github.com/kalash123e-cmd/leetcode/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/kalash123e-cmd/leetcode/tree/master/0930-binary-subarrays-with-sum) |
@@ -588,6 +590,7 @@
 | [0621-task-scheduler](https://github.com/kalash123e-cmd/leetcode/tree/master/0621-task-scheduler) |
 | [0692-top-k-frequent-words](https://github.com/kalash123e-cmd/leetcode/tree/master/0692-top-k-frequent-words) |
 | [0767-reorganize-string](https://github.com/kalash123e-cmd/leetcode/tree/master/0767-reorganize-string) |
+| [0869-reordered-power-of-2](https://github.com/kalash123e-cmd/leetcode/tree/master/0869-reordered-power-of-2) |
 | [0945-minimum-increment-to-make-array-unique](https://github.com/kalash123e-cmd/leetcode/tree/master/0945-minimum-increment-to-make-array-unique) |
 | [0992-subarrays-with-k-different-integers](https://github.com/kalash123e-cmd/leetcode/tree/master/0992-subarrays-with-k-different-integers) |
 | [1054-distant-barcodes](https://github.com/kalash123e-cmd/leetcode/tree/master/1054-distant-barcodes) |
@@ -737,6 +740,7 @@
 | [0767-reorganize-string](https://github.com/kalash123e-cmd/leetcode/tree/master/0767-reorganize-string) |
 | [0791-custom-sort-string](https://github.com/kalash123e-cmd/leetcode/tree/master/0791-custom-sort-string) |
 | [0857-minimum-cost-to-hire-k-workers](https://github.com/kalash123e-cmd/leetcode/tree/master/0857-minimum-cost-to-hire-k-workers) |
+| [0869-reordered-power-of-2](https://github.com/kalash123e-cmd/leetcode/tree/master/0869-reordered-power-of-2) |
 | [0881-boats-to-save-people](https://github.com/kalash123e-cmd/leetcode/tree/master/0881-boats-to-save-people) |
 | [0945-minimum-increment-to-make-array-unique](https://github.com/kalash123e-cmd/leetcode/tree/master/0945-minimum-increment-to-make-array-unique) |
 | [0973-k-closest-points-to-origin](https://github.com/kalash123e-cmd/leetcode/tree/master/0973-k-closest-points-to-origin) |
@@ -1051,6 +1055,7 @@
 ## Enumeration
 |  |
 | ------- |
+| [0869-reordered-power-of-2](https://github.com/kalash123e-cmd/leetcode/tree/master/0869-reordered-power-of-2) |
 | [1291-sequential-digits](https://github.com/kalash123e-cmd/leetcode/tree/master/1291-sequential-digits) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/kalash123e-cmd/leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2843-count-symmetric-integers](https://github.com/kalash123e-cmd/leetcode/tree/master/2843-count-symmetric-integers) |
