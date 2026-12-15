@@ -176,6 +176,7 @@
 | [1679-max-number-of-k-sum-pairs](https://github.com/kalash123e-cmd/leetcode/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/kalash123e-cmd/leetcode/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1695-maximum-erasure-value](https://github.com/kalash123e-cmd/leetcode/tree/master/1695-maximum-erasure-value) |
+| [1792-maximum-average-pass-ratio](https://github.com/kalash123e-cmd/leetcode/tree/master/1792-maximum-average-pass-ratio) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/kalash123e-cmd/leetcode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1814-count-nice-pairs-in-an-array](https://github.com/kalash123e-cmd/leetcode/tree/master/1814-count-nice-pairs-in-an-array) |
 | [1854-maximum-population-year](https://github.com/kalash123e-cmd/leetcode/tree/master/1854-maximum-population-year) |
@@ -635,6 +636,7 @@
 | [1405-longest-happy-string](https://github.com/kalash123e-cmd/leetcode/tree/master/1405-longest-happy-string) |
 | [1642-furthest-building-you-can-reach](https://github.com/kalash123e-cmd/leetcode/tree/master/1642-furthest-building-you-can-reach) |
 | [1675-minimize-deviation-in-array](https://github.com/kalash123e-cmd/leetcode/tree/master/1675-minimize-deviation-in-array) |
+| [1792-maximum-average-pass-ratio](https://github.com/kalash123e-cmd/leetcode/tree/master/1792-maximum-average-pass-ratio) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/kalash123e-cmd/leetcode/tree/master/1962-remove-stones-to-minimize-the-total) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/kalash123e-cmd/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/kalash123e-cmd/leetcode/tree/master/2091-removing-minimum-and-maximum-from-array) |
@@ -808,6 +810,7 @@
 | [1405-longest-happy-string](https://github.com/kalash123e-cmd/leetcode/tree/master/1405-longest-happy-string) |
 | [1642-furthest-building-you-can-reach](https://github.com/kalash123e-cmd/leetcode/tree/master/1642-furthest-building-you-can-reach) |
 | [1675-minimize-deviation-in-array](https://github.com/kalash123e-cmd/leetcode/tree/master/1675-minimize-deviation-in-array) |
+| [1792-maximum-average-pass-ratio](https://github.com/kalash123e-cmd/leetcode/tree/master/1792-maximum-average-pass-ratio) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/kalash123e-cmd/leetcode/tree/master/1962-remove-stones-to-minimize-the-total) |
 | [2208-minimum-operations-to-halve-array-sum](https://github.com/kalash123e-cmd/leetcode/tree/master/2208-minimum-operations-to-halve-array-sum) |
 | [2233-maximum-product-after-k-increments](https://github.com/kalash123e-cmd/leetcode/tree/master/2233-maximum-product-after-k-increments) |
