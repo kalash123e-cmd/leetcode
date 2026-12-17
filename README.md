@@ -334,6 +334,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/kalash123e-cmd/leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/kalash123e-cmd/leetcode/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/kalash123e-cmd/leetcode/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/kalash123e-cmd/leetcode/tree/master/0016-3sum-closest) |
@@ -376,6 +377,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/kalash123e-cmd/leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0005-longest-palindromic-substring](https://github.com/kalash123e-cmd/leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0012-integer-to-roman](https://github.com/kalash123e-cmd/leetcode/tree/master/0012-integer-to-roman) |
 | [0014-longest-common-prefix](https://github.com/kalash123e-cmd/leetcode/tree/master/0014-longest-common-prefix) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/kalash123e-cmd/leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
@@ -836,6 +838,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/kalash123e-cmd/leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/kalash123e-cmd/leetcode/tree/master/0022-generate-parentheses) |
 | [0042-trapping-rain-water](https://github.com/kalash123e-cmd/leetcode/tree/master/0042-trapping-rain-water) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/kalash123e-cmd/leetcode/tree/master/0124-binary-tree-maximum-path-sum) |
@@ -1190,4 +1193,8 @@
 |  |
 | ------- |
 | [0881-boats-to-save-people](https://github.com/kalash123e-cmd/leetcode/tree/master/0881-boats-to-save-people) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/kalash123e-cmd/leetcode/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
