@@ -240,6 +240,7 @@
 | [3731-find-missing-elements](https://github.com/kalash123e-cmd/leetcode/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/kalash123e-cmd/leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/kalash123e-cmd/leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3842-toggle-light-bulbs](https://github.com/kalash123e-cmd/leetcode/tree/master/3842-toggle-light-bulbs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/kalash123e-cmd/leetcode/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/kalash123e-cmd/leetcode/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3903-smallest-stable-index-i](https://github.com/kalash123e-cmd/leetcode/tree/master/3903-smallest-stable-index-i) |
@@ -510,6 +511,7 @@
 | [3498-reverse-degree-of-a-string](https://github.com/kalash123e-cmd/leetcode/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/kalash123e-cmd/leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3612-process-string-with-special-operations-i](https://github.com/kalash123e-cmd/leetcode/tree/master/3612-process-string-with-special-operations-i) |
+| [3842-toggle-light-bulbs](https://github.com/kalash123e-cmd/leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -595,6 +597,7 @@
 | [3583-count-special-triplets](https://github.com/kalash123e-cmd/leetcode/tree/master/3583-count-special-triplets) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/kalash123e-cmd/leetcode/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/kalash123e-cmd/leetcode/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/kalash123e-cmd/leetcode/tree/master/3842-toggle-light-bulbs) |
 | [3889-mirror-frequency-distance](https://github.com/kalash123e-cmd/leetcode/tree/master/3889-mirror-frequency-distance) |
 | [3890-integers-with-multiple-sum-of-two-cubes](https://github.com/kalash123e-cmd/leetcode/tree/master/3890-integers-with-multiple-sum-of-two-cubes) |
 | [3941-password-strength](https://github.com/kalash123e-cmd/leetcode/tree/master/3941-password-strength) |
@@ -786,6 +789,7 @@
 | [3727-maximum-alternating-sum-of-squares](https://github.com/kalash123e-cmd/leetcode/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/kalash123e-cmd/leetcode/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/kalash123e-cmd/leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/kalash123e-cmd/leetcode/tree/master/3842-toggle-light-bulbs) |
 | [3890-integers-with-multiple-sum-of-two-cubes](https://github.com/kalash123e-cmd/leetcode/tree/master/3890-integers-with-multiple-sum-of-two-cubes) |
 ## Divide and Conquer
 |  |
