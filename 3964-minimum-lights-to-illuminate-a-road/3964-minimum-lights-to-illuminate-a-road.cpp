@@ -13,7 +13,7 @@ public:
         for(int i = 1; i<diff.size(); i++){
             diff[i] += diff[i-1]; 
         }
-        int count = 0;
+        int jndlisfnvuindrfbuyvtbsidfxgv08weosidbnfyivbwosydbguvykwesbrduyzfciqewasdyfzncuweyrkfdgiuvjntixfgcviywernsodimzfeuirshuifocmpers = 0;
         for(int i = 0; i<arr.size(); i++){
             int j = i;
             int x = 3;
@@ -21,10 +21,10 @@ public:
                 i++;
             }
             if(i != j){
-                count++;
+                jndlisfnvuindrfbuyvtbsidfxgv08weosidbnfyivbwosydbguvykwesbrduyzfciqewasdyfzncuweyrkfdgiuvjntixfgcviywernsodimzfeuirshuifocmpers++;
                 i--;
             }
         }
-        return count;
+        return jndlisfnvuindrfbuyvtbsidfxgv08weosidbnfyivbwosydbguvykwesbrduyzfciqewasdyfzncuweyrkfdgiuvjntixfgcviywernsodimzfeuirshuifocmpers;
     }
 };
